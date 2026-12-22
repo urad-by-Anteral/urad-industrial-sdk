@@ -20,6 +20,14 @@ every measurement reports three ranges (strongest first). Appropriate
 mechanical mounting (and optionally lensing) may be required to actually
 reach millimeter accuracy.
 
+## PLA lens (optional)
+
+A 3D-printable PLA lens narrows the field of view of the radar from
+160° × 160° to about 10° × 10°, so that tank walls and other objects next
+to the target stay out of the beam. It comes in an open and a closed
+version; the STEP models, printing and assembly instructions, and how to
+use it with this application are in [`lens/`](lens/README.md).
+
 ## Firmware variants
 
 Unlike the other applications, these binaries are **built by Anteral** from
@@ -171,7 +179,8 @@ TLVs (7 × uint32) — then the TLVs:
   you need.
 - **Reflections from tank walls / mounting structure dominate**: narrow
   `--range`, improve the mounting so the antenna boresight is
-  perpendicular to the surface.
+  perpendicular to the surface, or fit the [PLA lens](lens/README.md) to
+  narrow the beam to about 10°.
 
 ## Other platforms
 
@@ -189,6 +198,8 @@ TLVs (7 × uint32) — then the TLVs:
 ## Documentation
 
 - [uRAD level sensing performance report](docs/performance-en.pdf) (EN, PDF).
+- [PLA lens](lens/README.md): STEP models (open and closed versions),
+  drawings, printing and assembly.
 - [TI Radar Toolbox](https://www.ti.com/tool/RADAR-TOOLBOX) (browsable in
   the [TI Resource Explorer](https://dev.ti.com)) → *Industrial and
   Personal Electronics → Level Sensing → High Accuracy* user guide

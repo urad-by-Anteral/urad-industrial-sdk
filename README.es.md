@@ -11,7 +11,7 @@ Instruments (antena en el encapsulado).
 | Directorio | Contenido |
 |---|---|
 | [`docs/`](docs) | Manual de usuario y guía del adaptador para Raspberry Pi (EN/ES) |
-| [`mechanical/`](mechanical) | Modelo 3D de la placa (STEP) |
+| [`mechanical/`](mechanical) | Modelo 3D de la placa (STEP); la lente de PLA para level sensing está en [`applications/level_sensing/lens/`](applications/level_sensing/lens) |
 | [`firmware/`](firmware) | Guía de flasheo; los binarios están en [Releases](../../releases) |
 | [`applications/`](applications) | Aplicaciones del producto (people tracking, level sensing, vital signs, area scanner, puertas automáticas, detección de obstáculos pequeños, CPD con clasificación) |
 
@@ -59,7 +59,10 @@ dedicado:
 urad-level-sensing --model IWR --control-port COM8 --data-port COM7 --max-distance 12
 ```
 
-Véase [`applications/level_sensing/`](applications/level_sensing).
+Véase [`applications/level_sensing/`](applications/level_sensing). Una
+lente de PLA imprimible en 3D (versión abierta y cerrada) reduce el campo
+de visión a unos 10° × 10°: véase [`applications/level_sensing/lens/`](applications/level_sensing/lens)
+(documentación en inglés).
 
 ### Vital Signs
 
